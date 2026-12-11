@@ -8,7 +8,7 @@ All art is drawn in code. Plain HTML, CSS and JavaScript modules: no build step,
 
 **Play it online:** <https://simonnicole.github.io/zookajillionaire/>
 
-To run it on your own computer instead: The game uses ES modules, so browsers won't run it straight from a `file://` path. Serve the folder with any small local web server, then open it:
+To run it on your own computer instead: the game uses ES modules, so browsers won't run it straight from a `file://` path. Serve the folder with any small local web server, then open it:
 
 ```sh
 # from this folder
